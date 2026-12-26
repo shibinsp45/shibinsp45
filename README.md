@@ -11,21 +11,15 @@
  
 </p>
   
--💬 A Passionate Product Designer 🖌️ Vibe Coder 💻 and Prompt Engineer 🧠
+- 💬 A Passionate Product Designer 🖌️ Vibe Coder 💻 and Prompt Engineer 🧠
+- 💼 Currently working as a *Product Designer and Vibe Coder*
+- 📍 Based in *India*
+- ❤️ Graduated  *B-Tech in  Computer Science and  Engineering*
+- 🎨 Expert in *Figma* design
+- 🤖 Expert in vibe coding tools: *Claude, ChatGPT and Codex*
+- 🚀 Currently Building *[Soul Village](https://soulxvillage.vercel.app)* and *[Drive-X](https://github.com/shibinsp45/Drive-X)* (car racing game)
+- 📌 All of my projects are available at: [Projects ](http://lnkiy.in/Repositories)
 
--:briefcase:Currently working as a *Product Designer and Vibe Coder*
-
--:round_pushpin:Based in *India*
-
--:heart:Graduated  *B-Tech in  Computer Science and  Engineering* 
-
--:art:Expert in *Figma* design
-
--:robot:Expert in vibe coding tools: *Claude, ChatGPT and Codex*
-
--:rocket:Currently Building *[Soul Village](https://soulxvillage.vercel.app)* and *[Drive-X](https://github.com/shibinsp45/Drive-X)* (car racing game)
-
--:pushpin:All of my projects are available at: [Projects ](http://lnkiy.in/Repositories) 
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> 
 <p align='center'>
