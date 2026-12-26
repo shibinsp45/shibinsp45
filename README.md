@@ -11,14 +11,14 @@
  
 </p>
   
-- 💬 A Passionate Product Designer 🖌️ Vibe Coder 💻 and Prompt Engineer 🧠
-- 💼 Currently working as a *Product Designer and Vibe Coder*
-- 📍 Based in *India*
-- ❤️ Graduated  *B-Tech in  Computer Science and  Engineering*
-- 🎨 Expert in *Figma* design
-- 🤖 Expert in vibe coding tools: *Claude, ChatGPT and Codex*
-- 🚀 Currently Building *[Soul Village](https://soulxvillage.vercel.app)* and *[Drive-X](https://github.com/shibinsp45/Drive-X)* (car racing game)
-- 📌 All of my projects are available at: [Projects ](http://lnkiy.in/Repositories)
+- <img src="assets/icons/about.svg" width="18" height="18" alt=""> A Passionate <b>Product Designer</b>, <b>Vibe Coder</b> and <b>Prompt Engineer</b>
+- <img src="assets/icons/work.svg" width="18" height="18" alt=""> Currently working as a <i>Product Designer and Vibe Coder</i>
+- <img src="assets/icons/location.svg" width="18" height="18" alt=""> Based in <i>India</i>
+- <img src="assets/icons/degree.svg" width="18" height="18" alt=""> Graduated <i>B-Tech in Computer Science and Engineering</i>
+- <img src="assets/icons/figma-small.svg" width="18" height="18" alt=""> Expert in <i>Figma</i> design
+- <img src="assets/icons/claude-small.svg" width="18" height="18" alt=""> Expert in vibe coding tools: <i>Claude, ChatGPT and Codex</i>
+- <img src="assets/icons/building.svg" width="18" height="18" alt=""> Currently Building <a href="https://soulxvillage.vercel.app">Soul Village</a> and <a href="https://github.com/shibinsp45/Drive-X">Drive-X</a> (car racing game)
+- <img src="assets/icons/projects.svg" width="18" height="18" alt=""> All of my projects are available at: <a href="http://lnkiy.in/Repositories">Projects</a>
 
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> 
@@ -36,6 +36,15 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=androidstudio,figma,ts,tailwind,bootstrap,firebase,gcp,py,materialui,postman,stackoverflow,codepen" />
   </a>
+</p>
+
+<p align="center">
+  <img src="assets/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude">
+  <img src="assets/icons/codex.svg" width="48" height="48" alt="Codex" title="Codex">
+  <img src="assets/icons/lovable.svg" width="48" height="48" alt="Lovable" title="Lovable">
+  <img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" title="Supabase">
+  <a href="https://paper.design"><img src="https://www.google.com/s2/favicons?domain=paper.design&sz=128" width="48" height="48" alt="Paper" title="Paper"></a>
+  <a href="https://www.linkedin.com/in/shibinsp45/"><img src="assets/icons/linkedin.svg" width="48" height="48" alt="LinkedIn" title="LinkedIn"></a>
 </p>
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
