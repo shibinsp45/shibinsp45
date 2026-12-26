@@ -1,7 +1,7 @@
 <h1 align="center"><b> Hello < Developers/ >!</b><img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> </h1> </h1>
 <h1 align="center"><b>I'am Shibin S P </h1>
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Full+Stack+Developer;Computer+Science+Engineer;UI/UX+Designer;AI+Enthusiast;Active+Learner/Researcher;Love+to+learn+new+things..<3">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Product+Designer;Vibe+Coder;Prompt+Engineer;Full+Stack+Developer;Computer+Science+Engineer;UI/UX+Designer;AI+Enthusiast;Active+Learner/Researcher;Love+to+learn+new+things..<3">
 
 <!--🖼️OCTOCAT-->
 <p align="center">
@@ -11,11 +11,19 @@
  
 </p>
   
--💬 A Passionate Full Stack Developer 💻 UI/UX Designer 🖌️
+-💬 A Passionate Product Designer 🖌️ Vibe Coder 💻 and Prompt Engineer 🧠
+
+-:briefcase:Currently working as a *Product Designer and Vibe Coder*
+
+-:round_pushpin:Based in *India*
 
 -:heart:Graduated  *B-Tech in  Computer Science and  Engineering* 
 
--:pencil2:Currently Learning *UI/UX Design*
+-:art:Expert in *Figma* design
+
+-:robot:Expert in vibe coding tools: *Claude, ChatGPT and Codex*
+
+-:rocket:Currently Building *[Soul Village](https://soulxvillage.vercel.app)* and *[Drive-X](https://github.com/shibinsp45/Drive-X)* (car racing game)
 
 -:pushpin:All of my projects are available at: [Projects ](http://lnkiy.in/Repositories) 
 <!--📏LINE-->
