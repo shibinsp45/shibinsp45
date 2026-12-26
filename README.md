@@ -1,5 +1,5 @@
 <h1 align="center"><b> Hello < Developers/ >!</b><img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> </h1> </h1>
-<h1 align="center"><b>I'am Shibin S P </h1>
+<h1 align="center"><b>I'm Shibin S P </h1>
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Product+Designer;Vibe+Coder;Prompt+Engineer;Full+Stack+Developer;Computer+Science+Engineer;UI/UX+Designer;AI+Enthusiast;Active+Learner/Researcher;Love+to+learn+new+things..<3">
 
@@ -9,8 +9,8 @@
 &nbsp;&nbsp;&nbsp;
 <img src="https://media0.giphy.com/media/KDDpcKigbfFpnejZs6/giphy.gif?cid=ecf05e47oy6f4zjs8g1qoiystc56cu7r9tb8a1fe76e05oty&rid=giphy.gif" height="180" align="middle" alt="Eat, code, repeat"> 
 </p>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shibinsp45" alt="shibinsp45" 
- 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shibinsp45&label=%F0%9F%91%80+PROFILE+VIEWS&color=ff4d8d&style=for-the-badge" alt="Profile views" height="36">
 </p>
   
 - <img src="assets/icons/about.svg" width="18" height="18" alt=""> A Passionate <b>Product Designer</b>, <b>Vibe Coder</b> and <b>Prompt Engineer</b>
@@ -26,7 +26,7 @@
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> 
 <h3 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" height="30" width ="35"> Languages and Tools:</h3>
 
-<h4 align="center">🤖 Vibe Coding</h4>
+<p align="center"><img src="https://img.shields.io/badge/VIBE_CODING-d97757?style=for-the-badge" alt="Vibe Coding"></p>
 <table align="center">
   <tr>
     <td align="center" width="96"><img src="assets/icons/claude.svg" width="48" height="48" alt="Claude"><br><sub>Claude</sub></td>
@@ -36,7 +36,7 @@
   </tr>
 </table>
 
-<h4 align="center">🗄️ Backend & Cloud</h4>
+<p align="center"><img src="https://img.shields.io/badge/BACKEND_%26_CLOUD-3ecf8e?style=for-the-badge" alt="Backend & Cloud"></p>
 <table align="center">
   <tr>
     <td align="center" width="96"><img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase"><br><sub>Supabase</sub></td>
@@ -45,14 +45,14 @@
   </tr>
 </table>
 
-<h4 align="center">🎨 Design</h4>
+<p align="center"><img src="https://img.shields.io/badge/DESIGN-a259ff?style=for-the-badge" alt="Design"></p>
 <table align="center">
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma"><br><sub>Figma</sub></td>
   </tr>
 </table>
 
-<h4 align="center">💻 Frontend</h4>
+<p align="center"><img src="https://img.shields.io/badge/FRONTEND-0ea5e9?style=for-the-badge" alt="Frontend"></p>
 <table align="center">
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"><br><sub>React</sub></td>
@@ -65,7 +65,7 @@
   </tr>
 </table>
 
-<h4 align="center">🌐 Community</h4>
+<p align="center"><img src="https://img.shields.io/badge/COMMUNITY-f59e0b?style=for-the-badge" alt="Community"></p>
 <table align="center">
   <tr>
     <td align="center" width="96"><a href="https://www.linkedin.com/in/shibinsp45/"><img src="assets/icons/linkedin.svg" width="48" height="48" alt="LinkedIn"></a><br><sub>LinkedIn</sub></td>
