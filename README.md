@@ -25,26 +25,54 @@
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> 
 <h3 align="center"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" height="30" width ="35"> Languages and Tools:</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=,mongodb,express,angular,react,nodejs,html,css,js," />
-  </a>
-</p>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,figma,ts,tailwind,bootstrap,firebase,gcp,py,materialui,postman,stackoverflow,codepen" />
-  </a>
-</p>
+<h4 align="center">🤖 Vibe Coding</h4>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/claude.svg" width="48" height="48" alt="Claude"><br><sub>Claude</sub></td>
+    <td align="center" width="96"><img src="assets/icons/codex.svg" width="48" height="48" alt="Codex"><br><sub>Codex</sub></td>
+    <td align="center" width="96"><img src="assets/icons/lovable.svg" width="48" height="48" alt="Lovable"><br><sub>Lovable</sub></td>
+    <td align="center" width="96"><a href="https://paper.design"><img src="https://www.google.com/s2/favicons?domain=paper.design&sz=128" width="48" height="48" alt="Paper"></a><br><sub>Paper</sub></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="assets/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude">
-  <img src="assets/icons/codex.svg" width="48" height="48" alt="Codex" title="Codex">
-  <img src="assets/icons/lovable.svg" width="48" height="48" alt="Lovable" title="Lovable">
-  <img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" title="Supabase">
-  <a href="https://paper.design"><img src="https://www.google.com/s2/favicons?domain=paper.design&sz=128" width="48" height="48" alt="Paper" title="Paper"></a>
-  <a href="https://www.linkedin.com/in/shibinsp45/"><img src="assets/icons/linkedin.svg" width="48" height="48" alt="LinkedIn" title="LinkedIn"></a>
-</p>
+<h4 align="center">🗄️ Backend & Cloud</h4>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase"><br><sub>Supabase</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase"><br><sub>Firebase</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud"><br><sub>Google Cloud</sub></td>
+  </tr>
+</table>
+
+<h4 align="center">🎨 Design</h4>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma"><br><sub>Figma</sub></td>
+  </tr>
+</table>
+
+<h4 align="center">💻 Frontend</h4>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"><br><sub>React</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"><br><sub>TypeScript</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"><br><sub>JavaScript</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML"><br><sub>HTML</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS"><br><sub>CSS</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap"><br><sub>Bootstrap</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=materialui" width="48" height="48" alt="Material UI"><br><sub>Material UI</sub></td>
+  </tr>
+</table>
+
+<h4 align="center">🌐 Community</h4>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><a href="https://www.linkedin.com/in/shibinsp45/"><img src="assets/icons/linkedin.svg" width="48" height="48" alt="LinkedIn"></a><br><sub>LinkedIn</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=stackoverflow" width="48" height="48" alt="Stack Overflow"><br><sub>Stack Overflow</sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=codepen" width="48" height="48" alt="CodePen"><br><sub>CodePen</sub></td>
+  </tr>
+</table>
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 <img  src ="https://github.com/shibinsp45/shibinsp45/blob/master/header_.png"
